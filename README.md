@@ -2,6 +2,7 @@ M.Sc. student in Computer Science and Engineering at **Politecnico di Milano** (
 I work close to the hardware — RTL in VHDL, C firmware on an ESP32-S3, measurements automated in Python — and I also ship software end to end. Looking for an internship in **firmware, digital design or design automation**.
 
 <p align="center">
+  <a href="https://github.com/Giovanniavino/vhdl-priority-queue"><img src="assets/card-vhdl.svg" width="49%" alt="VHDL Priority Queue"></a>
   <a href="https://github.com/Giovanniavino/progetto_api.2526"><img src="assets/card-hex.svg" width="49%" alt="Hex-grid Route Planner"></a>
   <a href="https://github.com/Giovanniavino/software_eng.project-main"><img src="assets/card-galaxy.svg" width="49%" alt="Galaxy Trucker"></a>
   <a href="https://github.com/Giovanniavino/roast-my-idea"><img src="assets/card-roast.svg" width="49%" alt="Roast My Idea"></a>
@@ -10,7 +11,6 @@ I work close to the hardware — RTL in VHDL, C firmware on an ESP32-S3, measure
 
 **Also**
 - **ESP32-S3 groovebox** *(in progress)* — pressure-pad sampler: analog mux scanning, I²S DAC, PSRAM samples; a Python analysis flow found a 7.1 kHz oscillation that a 128-tap FIR cut by ~34 dB.
-- **VHDL RTL design** — control logic + memory interface, assertion-based testbench (18/18 behavioral and post-synthesis), 50 MHz timing met in Vivado.
 - **Denclic** · software developer intern — sole developer of a Flask web app that automates a dental practice's workflow (PDF quote parsing, WhatsApp reminders, calendar export).
 
 | Skills | |
